@@ -32,3 +32,6 @@ Thumbs.db
 # Docker/runtime artifacts
 *.log
 *.pid
+
+# Local LinkedIn post export images
+linkedin-*.png

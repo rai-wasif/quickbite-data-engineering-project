@@ -354,7 +354,7 @@ This project demonstrates hands-on experience with:
 
 ## Author
 
-**Wasif Bhatti**
+**Muhammad Wasif**
 
 GitHub: https://github.com/rai-wasif
 
