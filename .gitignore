@@ -1,0 +1,34 @@
+# Local environment
+.env
+.venv/
+venv/
+env/
+
+# Python cache and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Airflow runtime output
+airflow/logs/*
+!airflow/logs/.gitkeep
+/logs/
+
+# Generated sample data
+data/sample_events/*.csv
+data/sample_events/*.jsonl
+
+# Original raw screenshot dump; curated README screenshots live in docs/screenshots/
+docs/ScreeenShots/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Docker/runtime artifacts
+*.log
+*.pid

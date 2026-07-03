@@ -1,0 +1,2 @@
+# Add Airflow-only Python packages here later if a DAG needs them.
+# Current Airflow setup does not need extra packages.

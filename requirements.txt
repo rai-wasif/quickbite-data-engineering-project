@@ -1,0 +1,29 @@
+# Environment variables
+python-dotenv
+
+# Synthetic data generation
+faker
+
+# Data processing
+pandas
+numpy
+
+# Kafka
+kafka-python
+
+# PostgreSQL
+psycopg2-binary
+SQLAlchemy
+
+# File formats
+pyarrow
+openpyxl
+
+# Progress bar
+tqdm
+
+# Data validation
+pydantic
+
+# Testing
+pytest
